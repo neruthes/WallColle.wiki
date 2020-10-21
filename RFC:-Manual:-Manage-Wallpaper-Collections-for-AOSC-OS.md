@@ -12,7 +12,7 @@ We are in good faith that you have mastered the fundamentals of how to maintain 
 
 ### Before Everything
 
-You need to know how WallColle itself works as a wallpaper contributing system.
+You need to know how WallColle itself works as a wallpaper contributing system. Read its README.
 
 ### Get Started
 
