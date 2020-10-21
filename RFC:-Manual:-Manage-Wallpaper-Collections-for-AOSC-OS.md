@@ -108,3 +108,9 @@ node make.js mypack $PKGDIR
 ```
 
 Notice that we are using $PKGDIR here as the DESTDIR parameter.
+
+### Continue in Ciel
+
+```
+ciel build -i testing-proposed aosc-wallpapers-mypack
+```
