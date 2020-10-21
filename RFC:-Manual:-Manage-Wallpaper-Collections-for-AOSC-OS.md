@@ -8,7 +8,7 @@ We are in good faith that you have mastered the fundamentals of how to maintain 
 2. Make a Pack in WallColle
 3. Build with Ciel
 
-## Define a Pack in WallColle
+## 1. Define a Pack in WallColle
 
 ### Before Everything
 
@@ -34,7 +34,8 @@ neruthes:8
 ```
 
 These lines define that this pack contains 3 wallpapers. Their namespaced IDs are 6, 7, and 8. They all belong to the contributor `neruthes`. The contributor username and the namespaced ID are separated by a colon (`:`) character.
-## Make a Pack in WallColle
+
+## 2. Make a Pack in WallColle
 
 ### Dependencies
 
@@ -66,7 +67,7 @@ Sometimes you may want to clear the output in order to make another pack.
 node clean.js
 ```
 
-## Build with Ciel
+## 3. Build with Ciel
 
 ### Create a New Package
 
