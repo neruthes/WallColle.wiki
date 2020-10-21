@@ -4,9 +4,9 @@ We are in good faith that you have mastered the fundamentals of how to maintain 
 
 ## Catalog
 
-- 1. Define a Pack in WallColle
-- 2. Make a Pack in WallColle
-- 3. Build with Ciel
+1. Define a Pack in WallColle
+2. Make a Pack in WallColle
+3. Build with Ciel
 
 ## Define a Pack in WallColle
 
