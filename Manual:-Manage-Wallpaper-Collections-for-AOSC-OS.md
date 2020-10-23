@@ -46,12 +46,14 @@ You will need Nodejs to make a pack.
 Making a pack is simple.
 
 ```
-node make.js mypack DESTDIR
+node make.js mypack DESTDIR VARIANT
 ```
 
 This command will make the pack which we just defined above.
 
 You can let DESTDIR be `.` for now. With this parameter, you may specify the desired output base directory.
+
+VARIANT should be `NORMAL`. However, if building for Retro, VARIANT should be `RETRO`.
 
 ### Outputs
 
@@ -64,7 +66,7 @@ For AOSC OS, we need to focus on `./usr`. This directory is what we want to merg
 Sometimes you may want to clear the output in order to make another pack.
 
 ```
-node clean.js
+bash clean.sh
 ```
 
 ## 3. Build with Ciel
